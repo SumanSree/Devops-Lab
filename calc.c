@@ -7,7 +7,9 @@ int main()
     printf("Simple Calculator\n");
     printf("1. Addition\n");
     printf("2. Subtraction\n");
-    printf("Enter your choice (1 or 2): ");
+    printf("3.Multiplication\n");
+    printf("4.Division\n");
+    printf("Enter your choice (1-4): ");
     scanf("%d", &choice);
 
     printf("Enter first number: ");
@@ -26,6 +28,14 @@ int main()
         case 2:
             result = num1 - num2;
             printf("Subtraction = %d\n", result);
+            break;
+	case 3:
+	    result = num1*num2;
+	    printf("Multiplication = %d\n", result);
+	    break;
+	case 4:
+	    result = num1/num2;
+            printf("Division = %d\n", result);
             break;
 
         default:
